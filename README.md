@@ -54,6 +54,7 @@ Scale your chatting operations with these OFM tools.
 * **OnlyMonster** - CRM with a built-in anti-detect browser, 7+ platforms. — [7-day trial →](https://ofm-tools.com/go/onlymonster)
 * **FlirtFlow** - Auto-reply drip sequences with real-time translation. — [First $50 free →](https://ofm-tools.com/go/flirtflow)
 * **BuddyX** - Script management and mass DM, rather than AI generation. — [See pricing →](https://ofm-tools.com/go/buddyx)
+* **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 * *👉 [Best OnlyFans CRM Review](https://ofm-tools.com/best-onlyfans-crm/)*
 * *👉 [Best AI Chat Tools for OnlyFans](https://ofm-tools.com/ai-chat-onlyfans/)*
 * *📊 [Open dataset: OnlyFans CRM comparison matrix](https://github.com/ofmtools/onlyfans-crm-comparison) — pricing, security and capability flags for 9 platforms, in CSV and JSON.*
